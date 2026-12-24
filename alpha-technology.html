@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alpha Technology | Analytics and digital books</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f7f8fa;--ink:#14233d;--soft:#4c5870;--card:#fff;--me:#14233d;--sun:#d6a84b}
+@media (prefers-color-scheme:dark){:root{--bg:#203251;--ink:#f7f8fa;--soft:#c5cde0;--card:#2b3f63;--me:#0f1b31}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif}
+.wrap{max-width:1120px;margin:auto;padding:0 24px}
+header{flex-wrap:wrap;gap:8px;display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+.logo{font:800 22px 'Plus Jakarta Sans',sans-serif}
+nav a{color:var(--ink);text-decoration:none;margin-left:24px;font-weight:600}
+a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:4px}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center;padding:56px 0 88px}
+h1{font:800 clamp(44px,7vw,82px)/1 'Plus Jakarta Sans',sans-serif;letter-spacing:-.03em}
+.lead{color:var(--soft);font-size:20px;max-width:28em;margin:24px 0 32px}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);padding:14px 26px;border-radius:40px;font-weight:600;text-decoration:none}
+.chat{display:flex;flex-direction:column;gap:14px}
+.msg{max-width:82%;padding:16px 20px;border-radius:24px 24px 24px 4px;background:var(--card)}
+.msg.me{align-self:flex-end;background:var(--me);color:#fff;border-radius:24px 24px 4px 24px}
+.msg.hi{background:var(--sun);color:#0f0f0f;font:800 24px/1.25 'Plus Jakarta Sans',sans-serif}
+section{padding:48px 0}
+h2{font:800 34px/1.15 'Plus Jakarta Sans',sans-serif;margin-bottom:24px}
+details{background:var(--card);border-radius:16px;padding:18px 22px;margin-bottom:12px;max-width:760px}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--soft);margin-top:10px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.product{padding:32px;border-radius:20px;background:var(--card);border-top:6px solid var(--sun)}
+.product h3{font:800 26px/1.2 'Plus Jakarta Sans',sans-serif}
+.product p{color:var(--soft);margin-top:12px}
+#assistant p{max-width:40em;margin-bottom:14px}
+#assistant h3{font:800 22px 'Plus Jakarta Sans',sans-serif;margin:28px 0 16px}
+.flow{columns:2 320px;column-gap:40px;padding-left:24px}
+.flow li{break-inside:avoid;margin-bottom:10px;padding-left:6px}
+.flow li::marker{font-weight:600}
+footer{padding:40px 0 120px;color:var(--soft)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:24px}nav a{margin-left:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Alpha Technology</div>
+    <nav aria-label="Main"><a href="#assistant">Assistant</a><a href="#products">Products</a><a href="#faq">Questions</a></nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Data insights and digital books.</h1>
+        <p class="lead">Alpha Technology is building Alpha Analytics AI and Alpha Books. Ask about either one using the chat button in the bottom-right corner.</p>
+        <a class="btn" href="#products">See our products</a>
+      </div>
+      <div class="chat" aria-label="Example conversation">
+        <div class="msg hi">Hi! How can I help you today?</div>
+        <div class="msg me">What is Alpha Analytics AI?</div>
+        <div class="msg">A platform for preparing, analysing and visualising your data.</div>
+        <div class="msg me">And Alpha Books?</div>
+        <div class="msg">A digital bookstore for reading and downloading PDF books.</div>
+      </div>
+    </div>
+
+    <section id="assistant">
+      <h2>Alpha Assistant Agent</h2>
+      <p>A text-based AI assistant, powered by Google’s Gemini API, designed to understand your instructions and carry out practical tasks, not just reply with text.</p>
+      <p>It is designed to answer questions, work with documents, analyse data, manage email and automate workflows. It asks for your approval before sensitive actions such as sending emails, deleting records or making payments.</p>
+      <h3>How a request is handled</h3>
+      <ol class="flow"><li>You send a text message in the chat.</li><li>The system receives and processes it.</li><li>The AI identifies what you want.</li><li>Relevant conversation history and memory are retrieved.</li><li>The reasoning engine analyses the request.</li><li>It decides whether to reply directly or carry out a task.</li><li>For complex tasks, the planner builds an execution plan.</li><li>Suitable agents, tools and services are selected.</li><li>It asks for your approval where necessary.</li><li>The tools and agents carry out the task.</li><li>The results are checked.</li><li>Any errors are recovered from or reported to you.</li><li>The results are formatted into a response.</li><li>The response arrives in the chat.</li><li>Relevant activity and context are saved for next time.</li></ol>
+    </section>
+
+    <section id="products">
+      <h2>Our products</h2>
+      <div class="products">
+        <article class="product"><h3>Alpha Analytics AI</h3><p>Transforming Data into Intelligence. Import from Google Sheets, prepare your data, run statistics, build charts and export reports as PDF or Excel.</p></article>
+        <article class="product"><h3>Alpha Books</h3><p>Your Digital Library. Your Books. Your Knowledge. Buy PDF books in naira with Paystack, then read online or download them.</p></article>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Questions</h2>
+      <details><summary>Where is the chat?</summary><p>Look for the round button in the bottom-right corner of this page.</p></details>
+      <details><summary>What should I include in my message?</summary><p>Say what you’re trying to do and where you’re stuck. Name the product you’re asking about.</p></details>
+      <details><summary>Should I share passwords or card details?</summary><p>No. Never type passwords, PINs or full card numbers into a chat.</p></details>
+    </section>
+  </main>
+
+  <footer>© 2026 Alpha Technology</footer>
+</div>
+
+<script>
+  window.BimpeAIChatWidgetConfig = {
+    clientId: "68d20e61-9c0d-4d17-b277-01a17307609a",
+    primaryColor: "#0f0f0f",
+    position: "right",
+    welcomeMessage: "Hi! How can I help you today?",
+    autoOpen: false
+  };
+</script>
+<script src="https://agent.bimpe.ai/widget.js"></script>
+</body>
+</html>
